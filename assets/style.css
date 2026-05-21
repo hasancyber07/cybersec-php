@@ -1,0 +1,19 @@
+body {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: lime;
+    color: black;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+}
